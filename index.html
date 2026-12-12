@@ -15,8 +15,8 @@
         /* Estilos personalizados para estética retro pixel art */
         body {
             font-family: 'VT323', monospace;
-            background-color: #2b192e;
-            background-image: radial-gradient(#4a2545 1px, transparent 1px);
+            background-color: #043e4e;
+            background-image: radial-gradient(#4261a3 1px, transparent 1px);
             background-size: 20px 20px;
             color: #fff0f5;
         }
@@ -27,23 +27,23 @@
 
         /* Bordes estilo ventana retro */
         .pixel-box {
-            background-color: #3d2240;
-            border: 4px solid #ff8da1;
+            background-color: #306690;
+            border: 4px solid #372435;
             box-shadow: 
-                0 6px 0 #1f1021,
-                inset 0 0 0 4px #2a162c;
+                0 6px 0 #a6859e,
+                inset 0 0 0 4px #c89dc3;
             border-radius: 12px;
         }
 
         .pixel-btn {
             font-family: 'Press Start 2P', cursive;
             transition: transform 0.1s, box-shadow 0.1s;
-            box-shadow: 0 4px 0 #9e2a47;
+            box-shadow: 0 4px 0 #2a9e79;
         }
 
         .pixel-btn:active {
             transform: translateY(4px);
-            box-shadow: 0 0 0 #9e2a47;
+            box-shadow: 0 0 0 #3ec570;
         }
 
         /* Asegura que el canvas se vea nítido sin borrosidad al escalar */
@@ -73,7 +73,7 @@
     <!-- Encabezado -->
     <header class="text-center my-4">
         <h1 class="font-pixel-title text-xl sm:text-3xl text-pink-300 drop-shadow-[0_4px_0_#9e2a47] leading-relaxed">
-            Nuestro amor en pixeles 🤍
+            Nosotras como pixelitos 🤍
         </h1>
         <p class="text-xl sm:text-2xl text-pink-200 mt-2">
             aqui puedes dibujarnos y luego guardar la foto!
@@ -99,7 +99,7 @@
                 
                 <!-- Mensaje de confirmación (reemplaza alert) -->
                 <div id="toastMsg" class="hidden mt-3 text-center text-lg text-emerald-300 bg-emerald-950/80 border border-emerald-500 px-4 py-1 rounded-lg w-full">
-                    ✨ ¡Imagen descargada con éxito! ✨
+                      ¡Imagen descargada! 
                 </div>
             </div>
         </div>
@@ -118,10 +118,10 @@
                     <label class="block text-xl text-pink-100 mb-2">Ambiente:</label>
                     <div class="grid grid-cols-2 gap-3">
                         <button type="button" data-bg="sunset" class="bg-selector active py-2 px-3 rounded-lg bg-gradient-to-r from-orange-400 via-pink-500 to-purple-600 text-white font-bold text-lg border-2 border-white shadow">
-                            🌅 Atardecer Cálido
+                             Atardecer 
                         </button>
                         <button type="button" data-bg="starry" class="bg-selector py-2 px-3 rounded-lg bg-gradient-to-r from-indigo-950 via-purple-900 to-slate-900 text-indigo-200 font-bold text-lg border-2 border-transparent hover:border-pink-300 shadow">
-                            🌌 Noche Estrellada
+                             Noche con estrellitas
                         </button>
                     </div>
                 </div>
@@ -130,11 +130,11 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
                         <label for="namesInput" class="block text-xl text-pink-100 mb-1">Nuestros Nombres:</label>
-                        <input type="text" id="namesInput" maxlength="24" value="Valentina & laura" placeholder="Ej: Valen & Laury"
+                        <input type="text" id="namesInput" maxlength="24" value="Valentina y Laury" placeholder="Ej: Valen & Laury"
                             class="w-full bg-[#241226] border-2 border-pink-400/60 focus:border-pink-300 rounded-lg px-3 py-2 text-xl text-white outline-none">
                     </div>
                     <div>
-                        <label for="msgInput" class="block text-xl text-pink-100 mb-1">Mensaje Corto:</label>
+                        <label for="msgInput" class="block text-xl text-pink-100 mb-1">Mensajito para la foto:</label>
                         <input type="text" id="msgInput" maxlength="32" value="Contigo todo es único ♥" placeholder="Ej: Te amo, bae"
                             class="w-full bg-[#241226] border-2 border-pink-400/60 focus:border-pink-300 rounded-lg px-3 py-2 text-xl text-white outline-none">
                     </div>
@@ -147,7 +147,7 @@
                 <!-- Chica 1 (Izquierda) -->
                 <div class="bg-[#2a162c] p-4 rounded-xl border-2 border-pink-400/30 space-y-3">
                     <h3 class="font-pixel-title text-xs text-rose-300 text-center pb-1 border-b border-pink-400/20">
-                        👩🏻 Chica 1 (Izq)
+                        Primera persona
                     </h3>
                     
                     <!-- Piel -->
@@ -182,7 +182,7 @@
                 <!-- Chica 2 (Derecha) -->
                 <div class="bg-[#2a162c] p-4 rounded-xl border-2 border-pink-400/30 space-y-3">
                     <h3 class="font-pixel-title text-xs text-rose-300 text-center pb-1 border-b border-pink-400/20">
-                        👩🏽 Chica 2 (Der)
+                        Segunda persona
                     </h3>
                     
                     <!-- Piel -->
@@ -246,7 +246,7 @@
         // Estado actual del retrato
         const state = {
             bg: 'sunset', // 'sunset' o 'starry'
-            names: 'Valentina & laura',
+            names: 'Valentina & Laura',
             message: 'Contigo todo es único ♥',
             girl1: {
                 skin: '#fde0d0',
